@@ -1,0 +1,1 @@
+SERVER LOG ANALYSIS REPORT\nTotal lines: 1\nTotal words: 105\nTotal characters: 1072\nINFO: 1\nWARNING: 1\nERROR: 1\nTop 5 words: [('info', 8), ('warning', 8), ('error', 8), ('user', 4), ('login', 4)]
